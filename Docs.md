@@ -1,0 +1,1 @@
+For now, use the "view source" or "show page source" functionality of your browser as documentation.
